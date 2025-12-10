@@ -1,0 +1,66 @@
+{
+    "my_name": "김** (나)",
+    "family_name": "김씨 대가족",
+    "motto": "뿌리 깊은 나무, 세대를 잇는 사랑",
+    "members": [
+        {
+            "id": 1,
+            "role": "근원의 뿌리",
+            "name": "박**",
+            "image": "grandma.jpg",
+            "relation": "할머니",
+            "generation": 1,
+            "bio": "가족의 근원. 따뜻한 마음으로 모두를 보듬어 주시는 분."
+        },
+        {
+            "id": 2,
+            "role": "나의 기둥",
+            "name": "김**",
+            "image": "father.jpg",
+            "relation": "아버지",
+            "generation": 2,
+            "bio": "삶의 지혜와 경험을 전수해 주시는 든든한 아버지."
+        },
+        {
+            "id": 3,
+            "role": "연결고리 (나)",
+            "name": "김**",
+            "image": "me.jpg",
+            "relation": "나",
+            "generation": 3,
+            "bio": "세대의 연결고리. 모든 관계를 기록하고 이어가는 중심입니다."
+        },
+        {
+            "id": 4,
+            "role": "나의 든든한 지원군",
+            "name": "김**",
+            "image": "brother.jpg",
+            "relation": "형제자매",
+            "generation": 3,
+            "bio": "나와 가장 가까운 친구이자 조언자. 유쾌함 담당!"
+        },
+        {
+            "id": 5,
+            "role": "미래의 가지",
+            "name": "김**",
+            "image": "daughter.jpg",
+            "relation": "나의 딸",
+            "generation": 4,
+            "bio": "가족의 미래. 항상 밝고 호기심 넘치는 사랑스러운 딸."
+        },
+        {
+            "id": 6,
+            "role": "가족의 활력소",
+            "name": "이**",
+            "image": "nephew.jpg",
+            "relation": "조카",
+            "generation": 4,
+            "bio": "활력이 넘치는 귀여운 조카. 가족의 비타민 같은 존재."
+        }
+    ],
+    "timeline_events": [
+        { "year": 1960, "title": "가문의 시작", "description": "할머니, 할아버지의 결혼으로 가계가 시작되다." },
+        { "year": 1990, "title": "나의 탄생", "description": "3세대의 연결고리가 태어나고 대가족이 더욱 커지다." },
+        { "year": 2020, "title": "4세대의 등장", "description": "나의 딸과 조카가 태어나 미래를 밝히다." }
+    ]
+}
